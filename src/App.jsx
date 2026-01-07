@@ -53,10 +53,7 @@ export default function App() {
     setCartItems(cartItems.filter((item) => item.id !== productId));
   };
 
-  const setModel = () => {
-    setModelState(!checkModelState);
-  };
-
+  
   function setCategory(category, isChecked) {
     setSelectedCategories((item) =>
       isChecked ? [...item, category] : item.filter((item) => item !== category)
